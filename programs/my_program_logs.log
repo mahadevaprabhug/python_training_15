@@ -1,0 +1,14 @@
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : This is my info message
+DEBUG : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : This is my debug message
+CRITICAL : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : This is my critical message
+ERROR : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : This is my error message
+WARNING : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : This is my warning message
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Reached try block
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Reached except block
+ERROR : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Error message is: [Errno 2] No such file or directory: 'D:\\some\\wrong\\path.txt'
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : In this except block, we are writing logic to solve file open error
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : like file-not-found, permission-error etc
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Reached finally block
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Closing file handle
+INFO : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Not able to close file handle
+ERROR : 2025-08-01 14:47:02,298 : 14_program_on_capturing_logs.py : Error message is: name 'my_file_handle' is not defined

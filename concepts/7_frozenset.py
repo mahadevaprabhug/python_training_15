@@ -1,0 +1,74 @@
+"""
+Frozenset:
+        - We have option to store multiple values like list of employee names etc
+        - We can store UNIQUE values
+        - NO index number will be assigned to each value
+        - UN-ORDERED
+"""
+
+# -----------------
+# Shortcuts
+# -----------------
+# strings: '', " ", ''' ''', """ """
+# tuple: ()
+# frozenset: No shortcut
+# list = []
+# set = {} # if only values present inside {} then it will create set
+# dictionary: {} # if key/value pair present inside {} then it will create dictionary
+##############################
+
+print("Frozenset PART-1:")
+print("Store UNIQUE values")
+print("-"*20)
+# -----------------
+
+my_fs = frozenset(['emp-1', 'emp-2', 'emp-1', "emp-3", "emp-1"])
+print(my_fs) # It ignore duplicates
+
+print("#"*40, end="\n\n")
+##############################
+
+# -----------------
+# Convert from one type to other type
+# -----------------
+my_fs = frozenset(['emp-1', 'emp-2', 'emp-1', "emp-3", "emp-1"])
+L = list(my_fs)
+T = tuple(L)
+S = frozenset(L)
+##############################
+
+print("Frozenset PART-2:")
+print("Methods present in frozenset class:")
+print("-"*20)
+# -----------------
+
+print(dir(my_fs))
+# OR
+# print(dir(frozenset))
+
+print("#"*40, end="\n\n")
+##############################
+
+print("Frozenset PART-3:")
+print("Trying 'union', 'intersection', 'difference'")
+print("-"*20)
+# -----------------
+
+sb_account_customers = frozenset(['emp-1', 'emp-2', 'emp-3', "emp-4"])
+print("sb_account_customers:", sb_account_customers, end="\n\n")
+
+loan_account_customers = frozenset(['emp-3', "emp-4", 'emp-5', 'emp-6'])
+print("loan_account_customers:", loan_account_customers, end="\n\n")
+
+all_customers = sb_account_customers.union(loan_account_customers)
+print("all_customers:", all_customers, end="\n\n")
+
+customers_having_both = sb_account_customers.intersection(loan_account_customers)
+print("customers_having_both:", customers_having_both, end="\n\n")
+
+customers_not_having_loan = sb_account_customers.difference(loan_account_customers)
+print("customers_not_having_loan:", customers_not_having_loan, end="\n\n")
+
+print("#"*40, end="\n\n")
+##############################
+

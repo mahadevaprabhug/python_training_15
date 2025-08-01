@@ -1,0 +1,80 @@
+,IP,DATE,URL,website_title,main_menu,all_paragraphs,all_urls
+0,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Welcome to Python.org,About,"Notice: While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience. ",https://www.python.org/psf/
+1,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,Downloads,"The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions in Python 3",https://docs.python.org
+2,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,Documentation,"Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists in Python 3",https://pypi.org/
+3,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,Community,"Calculations are simple with Python, and expression syntax is straightforward: the operators +, -, * and / work as expected; parentheses () can be used for grouping. More about simple math functions in Python 3.",https://psfmember.org/civicrm/contribute/transact?reset=1&id=2
+4,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,Success Stories,"Python knows the usual control flow statements that other languages speak — if, for, while and range — with some of its own twists, of course. More control flow tools in Python 3",https://www.linkedin.com/company/python-software-foundation/
+5,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,"Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python 3 overview.",https://fosstodon.org/@ThePSF
+6,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,https://twitter.com/ThePSF
+7,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,,"Whether you're new to programming or an experienced developer, it's easy to learn and use Python.",http://brochure.getpython.info/
+8,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,Start with our Beginner’s Guide,https://docs.python.org/3/license.html
+9,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,Python source code and installers are available for download for all versions!,https://wiki.python.org/moin/BeginnersGuide
+10,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,Latest: Python 3.13.5,https://devguide.python.org/
+11,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,"Documentation for Python's standard library, along with tutorials and guides, are available online.",https://docs.python.org/faq/
+12,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,docs.python.org,http://wiki.python.org/moin/Languages
+13,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,,Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go.,https://peps.python.org
+14,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,jobs.python.org,https://wiki.python.org/moin/PythonBooks
+15,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,More,https://wiki.python.org/moin/
+16,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,More,http://pyfound.blogspot.com/
+17,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,More,http://pycon.blogspot.com/
+18,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,"Using Python to build a solution for instant tokenized real estate redemptions by Brian Whippo, Head of Developer Relations, Algorand Foundation",http://planetpython.org/
+19,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,,More,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+20,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,"The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more ",http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator
+21,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,"
+Become a Member
+Donate to the PSF
+",https://docs.python.org
+22,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,"
+Copyright ©2001-2025.
+                             Python Software Foundation
+                             Legal Statements
+                             Privacy Notice
+
+",https://blog.python.org
+23,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://pyfound.blogspot.com/2025/07/psf-board-nominations-opening-july-29th.html
+24,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://pythoninsider.blogspot.com/2025/07/python-314-release-candidate-1-is-go.html
+25,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,,,https://pyfound.blogspot.com/2025/07/affirm-your-psf-membership-voting-status.html
+26,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://mailchi.mp/python/python-software-foundation-july-2024-newsletter-19880429
+27,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://pyfound.blogspot.com/2025/07/notice-of-python-software-foundation.html
+28,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://www.djangoproject.com/
+29,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://www.pylonsproject.org/
+30,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://bottlepy.org
+31,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,,,http://tornadoweb.org
+32,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://flask.pocoo.org/
+33,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://www.web2py.com/
+34,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://wiki.python.org/moin/TkInter
+35,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://wiki.gnome.org/Projects/PyGObject
+36,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://www.riverbankcomputing.co.uk/software/pyqt/intro
+37,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,,,,https://wiki.qt.io/PySide
+38,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://kivy.org/
+39,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://www.wxpython.org/
+40,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,https://dearpygui.readthedocs.io/en/latest/
+41,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,,,,http://www.scipy.org
+42,127.0.0.1,,,,,,http://pandas.pydata.org/
+43,127.0.0.1,,,,,,http://ipython.org
+44,127.0.0.1,,,,,,http://buildbot.net/
+45,127.0.0.1,,,,,,http://trac.edgewall.org/
+46,127.0.0.1,,,,,,http://roundup.sourceforge.net/
+47,127.0.0.1,,,,,,http://www.ansible.com
+48,127.0.0.1,,,,,,https://saltproject.io
+49,127.0.0.1,,,,,,https://www.openstack.org
+50,127.0.0.1,,,,,,https://xon.sh
+51,127.0.0.1,,,,,,http://brochure.getpython.info/
+52,127.0.0.1,,,,,,https://docs.python.org/3/license.html
+53,127.0.0.1,,,,,,https://wiki.python.org/moin/BeginnersGuide
+54,127.0.0.1,,,,,,https://devguide.python.org/
+55,127.0.0.1,,,,,,https://docs.python.org/faq/
+56,127.0.0.1,,,,,,http://wiki.python.org/moin/Languages
+57,127.0.0.1,,,,,,https://peps.python.org
+58,127.0.0.1,,,,,,https://wiki.python.org/moin/PythonBooks
+59,127.0.0.1,,,,,,https://wiki.python.org/moin/
+60,127.0.0.1,,,,,,http://pyfound.blogspot.com/
+61,127.0.0.1,,,,,,http://pycon.blogspot.com/
+62,127.0.0.1,,,,,,http://planetpython.org/
+63,127.0.0.1,,,,,,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+64,127.0.0.1,,,,,,https://devguide.python.org/
+65,127.0.0.1,,,,,,https://github.com/python/cpython/issues
+66,127.0.0.1,,,,,,https://mail.python.org/mailman/listinfo/python-dev
+67,127.0.0.1,,,,,,https://github.com/python/pythondotorg/issues
+68,127.0.0.1,,,,,,https://status.python.org/
+69,127.0.0.1,,,,,,https://policies.python.org/python.org/Privacy-Notice/
